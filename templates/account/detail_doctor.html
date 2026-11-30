@@ -1,0 +1,8 @@
+<h1>Detail du docteur{{doctor.id}}</h1>
+<ul>
+{%for a in liste %}
+    <li>{{a.username}}</li>
+    {%empty%}
+    <p>Aucun rdvs trouvé.</p>
+{%endfor%}
+</ul>
