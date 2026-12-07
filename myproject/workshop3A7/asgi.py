@@ -1,5 +1,5 @@
 """
-ASGI config for workshop project.
+ASGI config for workshop3A7 project.
 
 It exposes the ASGI callable as a module-level variable named ``application``.
 
@@ -11,6 +11,6 @@ import os
 
 from django.core.asgi import get_asgi_application
 
-os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'workshop.settings')
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'workshop3A7.settings')
 
 application = get_asgi_application()
